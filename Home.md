@@ -1,6 +1,6 @@
 # API 명세서 
 
-## BaseURL: 
+## BaseURL: 3.139.176.195
 
 - Main
   - [[GET]게시물 불러오기 API] ( )
