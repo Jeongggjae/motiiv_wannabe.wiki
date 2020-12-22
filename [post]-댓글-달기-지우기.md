@@ -7,7 +7,7 @@
 ### Body
 ```
 {
-  "UserId":"5e009585beecc40d80a4c835",
+  "UserId":"3",
   "content":"댓글추가한당"
 }
 ```
