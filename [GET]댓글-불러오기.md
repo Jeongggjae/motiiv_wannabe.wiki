@@ -1,6 +1,6 @@
 |메소드|경로|설명|
 |---|---|---|
-|POST|/get/:postId/getcomment|댓글 가져오기|
+|GET|/post/:postId/getcomment|댓글 가져오기|
 
 
 
