@@ -6,7 +6,7 @@
 
 ### Response
 
-**댓글 추가 성공**
+**동영상 읽기 성공**
 ```javascript
 {
     "status": 200,
